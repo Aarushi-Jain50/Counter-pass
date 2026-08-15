@@ -1,0 +1,108 @@
+.counter {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 22px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: rgba(15, 23, 42, 0.08) 0px 20px 45px;
+}
+
+.count-display {
+    text-align: center;
+    font-size: 53px;
+}
+
+.currentCount {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.btn {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    width: 250px;
+    height: 140px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn i {
+    font-size: 32px;
+    margin-bottom: 8px;
+
+}
+
+.btn-one {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    width: 250px;
+    height: 140px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.btn-one:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-one i {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+#btn {
+    /* border: 2px solid white; */
+    background-color: #ebd3d5;
+    padding: 15px;
+    border-radius: 30px;
+    color: black;
+}
+
+.reset-button {
+    display: flex;
+    justify-content: center;
+}
+
+.reset-btn {
+    width: 25%;
+    height: 7vh;
+    border-radius: 12px;
+    border: none;
+    background-color: rgb(41, 41, 197);
+    color: white;
+}
+
